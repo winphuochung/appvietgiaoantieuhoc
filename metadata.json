@@ -1,0 +1,6 @@
+{
+  "name": "EduMaster AI",
+  "description": "Chuyên gia Thiết kế Giáo dục và Trợ lý Sư phạm Số hỗ trợ giáo viên soạn giáo án chuẩn Công văn 2345, tích hợp công cụ EdTech, đánh giá theo Thông tư 27 và phản biện sư phạm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
